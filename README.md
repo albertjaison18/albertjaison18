@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Albert Jaison 👋
 
-<!--
-**albertjaison18/albertjaison18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science and Engineering student and a full-stack developer. I enjoy building clean, scalable applications, exploring Linux environments, and continuously learning new technologies. 
 
-Here are some ideas to get you started:
+### 💻 Tech Stack
+*   **Languages:** Python, JavaScript
+*   **Frontend & Mobile:** React, React Native
+*   **Backend & Data:** Node.js, MongoDB
+*   **Systems & Infrastructure:** Linux (Fedora), AWS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📈 GitHub Activity
+
+<div align="left">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=albertjaison18&show_icons=true&theme=radical&hide_border=true"/>
+</div>
+
+---
+
+### 📫 Connect
+Always open to discussing software architecture, full-stack development, or the latest in tech.
